@@ -1,0 +1,588 @@
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #080817;
+    color: #f5f3ff;
+    min-height: 100vh;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+/* =================================
+   2. MAIN CONTAINER
+================================= */
+
+.game-container {
+    max-width: 1150px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* =================================
+   3. HEADER
+================================= */
+
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+    border-bottom: 1px solid #24213f;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #813cff, #3478ff);
+    border-radius: 13px;
+    font-size: 25px;
+    box-shadow: 0 0 20px rgba(129, 60, 255, 0.4);
+}
+
+.logo h1 {
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #9b8cc7;
+    margin-top: 4px;
+}
+
+.game-status {
+    color: #b9a5ff;
+    font-size: 11px;
+    letter-spacing: 1px;
+    border: 1px solid #40316c;
+    border-radius: 20px;
+    padding: 10px 15px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background-color: #52f5bd;
+    border-radius: 50%;
+    margin-right: 7px;
+    box-shadow: 0 0 9px #52f5bd;
+}
+
+/* =================================
+   4. INTRODUCTION
+================================= */
+
+.intro-section {
+    text-align: center;
+    padding: 55px 15px 35px;
+}
+
+.intro-label {
+    color: #9b70ff;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.intro-section h2 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.intro-section h2 span {
+    background: linear-gradient(90deg, #a56bff, #43a4ff);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.intro-section > p:last-child {
+    color: #8886a8;
+    font-size: 14px;
+}
+
+/* =================================
+   5. SCOREBOARD
+================================= */
+
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin: 15px auto 45px;
+}
+
+.score-card {
+    width: 190px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    background-color: #111127;
+}
+
+.player-score {
+    border: 1px solid #6740b9;
+    box-shadow: 0 0 20px rgba(129, 60, 255, 0.12);
+}
+
+.computer-score {
+    border: 1px solid #2466a9;
+    box-shadow: 0 0 20px rgba(52, 120, 255, 0.12);
+}
+
+.score-card p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa5c8;
+}
+
+.score-card h2 {
+    font-size: 42px;
+    margin: 8px 0;
+}
+
+.player-score h2 {
+    color: #b58aff;
+}
+
+.computer-score h2 {
+    color: #63b4ff;
+}
+
+.score-card span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #77738f;
+}
+
+.score-divider {
+    color: #77718f;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* =================================
+   6. GAME AREA
+================================= */
+
+.game-area {
+    background: linear-gradient(145deg, #111127, #0d0d20);
+    border: 1px solid #282345;
+    border-radius: 22px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+.round-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.round-badge {
+    background-color: #33205c;
+    color: #c6aaff;
+    border: 1px solid #6740b9;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.round-info p {
+    color: #8886a8;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.choice-title {
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.choice-description {
+    color: #85829e;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   7. CHOICE CARDS
+================================= */
+
+.choices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.choice-card {
+    min-height: 190px;
+    background-color: #17152e;
+    border: 1px solid #3b2c65;
+    border-radius: 16px;
+    padding: 22px 12px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.choice-icon {
+    display: block;
+    font-size: 43px;
+    margin-bottom: 16px;
+    transition: 0.3s ease;
+}
+
+.choice-card h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.choice-card p {
+    color: #85829e;
+    font-size: 10px;
+}
+
+.rock:hover {
+    border-color: #b16bff;
+    box-shadow: 0 0 25px rgba(177, 107, 255, 0.3);
+    transform: translateY(-7px);
+}
+
+.paper:hover {
+    border-color: #4bafff;
+    box-shadow: 0 0 25px rgba(75, 175, 255, 0.3);
+    transform: translateY(-7px);
+}
+
+.scissors:hover {
+    border-color: #ff6bd6;
+    box-shadow: 0 0 25px rgba(255, 107, 214, 0.3);
+    transform: translateY(-7px);
+}
+
+.choice-card:hover .choice-icon {
+    transform: scale(1.15);
+}
+
+/* =================================
+   8. BATTLE RESULT
+================================= */
+
+.battle-result {
+    max-width: 650px;
+    margin: 35px auto 0;
+}
+
+.battle-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 23px;
+    background-color: #0b0b1b;
+    border: 1px solid #25213f;
+    border-radius: 15px;
+}
+
+.battle-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.battle-side p {
+    color: #85829e;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.battle-side span {
+    font-size: 42px;
+    min-height: 55px;
+}
+
+.battle-side small {
+    color: #bba5ff;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.battle-vs {
+    color: #8d70d6;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.result-message {
+    margin-top: 20px;
+    padding: 17px;
+    background-color: #21183d;
+    border: 1px solid #493075;
+    border-radius: 10px;
+    color: #d0b9ff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =================================
+   9. RESET BUTTON
+================================= */
+
+.reset-button {
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: transparent;
+    border: 1px solid #59408a;
+    border-radius: 9px;
+    color: #c5aaff;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.reset-button:hover {
+    background-color: #39235e;
+    box-shadow: 0 0 18px rgba(129, 60, 255, 0.2);
+}
+
+/* =================================
+   10. BATTLE HISTORY
+================================= */
+
+.history-section {
+    margin-top: 40px;
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.history-heading h2 {
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.history-heading p {
+    font-size: 12px;
+    color: #85829e;
+}
+
+.history-count {
+    color: #a991e6;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.empty-history {
+    text-align: center;
+    padding: 23px;
+    background-color: #111127;
+    border: 1px solid #282345;
+    border-radius: 12px;
+    color: #77738f;
+    font-size: 12px;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    background-color: #111127;
+    border: 1px solid #282345;
+    border-radius: 10px;
+}
+
+.history-item p {
+    color: #aaa5c8;
+    font-size: 12px;
+}
+
+.history-item strong {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.history-item .win {
+    color: #65edb5;
+}
+
+.history-item .lose {
+    color: #ff7895;
+}
+
+.history-item .draw {
+    color: #79baff;
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+.game-footer {
+    text-align: center;
+    padding: 35px 10px;
+    margin-top: 25px;
+    border-top: 1px solid #24213f;
+    color: #686681;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+/* =================================
+   12. GAME ANIMATIONS
+================================= */
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 8px rgba(153, 94, 255, 0.1);
+    }
+
+    50% {
+        box-shadow: 0 0 22px rgba(153, 94, 255, 0.3);
+    }
+}
+
+.result-message {
+    animation: glow 2s infinite;
+}
+
+.choice-card:active {
+    transform: scale(0.96);
+}
+
+/* =================================
+   13. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 700px) {
+    .game-container {
+        width: 94%;
+    }
+
+    .game-header {
+        gap: 15px;
+    }
+
+    .logo h1 {
+        font-size: 16px;
+    }
+
+    .game-status {
+        font-size: 9px;
+        padding: 8px 10px;
+    }
+
+    .intro-section h2 {
+        font-size: 32px;
+    }
+
+    .scoreboard {
+        gap: 15px;
+    }
+
+    .score-card {
+        width: 145px;
+        padding: 16px;
+    }
+
+    .game-area {
+        padding: 25px 16px;
+    }
+
+    .choices {
+        gap: 10px;
+    }
+
+    .choice-card {
+        min-height: 160px;
+        padding: 17px 7px;
+    }
+
+    .choice-icon {
+        font-size: 35px;
+    }
+
+    .choice-card h3 {
+        font-size: 11px;
+    }
+
+    .choice-card p {
+        font-size: 9px;
+    }
+
+    .battle-display {
+        gap: 15px;
+        padding: 18px 10px;
+    }
+}
+
+@media (max-width: 420px) {
+    .game-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .score-card {
+        width: 125px;
+    }
+
+    .choices {
+        grid-template-columns: 1fr;
+    }
+
+    .choice-card {
+        min-height: 125px;
+    }
+
+    .history-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

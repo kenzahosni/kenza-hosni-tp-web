@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ConvertIt is a simple and modern unit converter.">
+    <title>ConvertIt | Unit Converter</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">↔</span>
+                <h2>ConvertIt</h2>
+            </div>
+
+            <p class="sidebar-label">CONVERTERS</p>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-category="length">
+                    <span>📏</span> Length
+                </button>
+
+                <button class="nav-item" data-category="mass">
+                    <span>⚖️</span> Mass
+                </button>
+
+                <button class="nav-item" data-category="temperature">
+                    <span>🌡️</span> Temperature
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Simple conversions.</p>
+                <p>Smarter results.</p>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="top-header">
+                <div>
+                    <p class="welcome-text">WELCOME TO CONVERTIT</p>
+                    <h1>Unit Converter</h1>
+                    <p class="header-description">
+                        Convert measurements quickly and easily.
+                    </p>
+                </div>
+
+                <div class="header-badge">
+                    <span>●</span> All systems ready
+                </div>
+            </header>
+
+            <!-- CONVERTER SECTION -->
+            <section class="converter-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Make a conversion</h2>
+                        <p>Choose your units and enter a value.</p>
+                    </div>
+                    <span class="section-icon">⇄</span>
+                </div>
+
+                <div class="converter-card">
+
+                    <div class="input-group">
+                        <label for="input-value">Amount</label>
+                        <input
+                            type="number"
+                            id="input-value"
+                            placeholder="Enter a number"
+                            step="any"
+                        >
+                    </div>
+
+                    <div class="units-container">
+
+                        <div class="input-group">
+                            <label for="from-unit">From</label>
+                            <select id="from-unit"></select>
+                        </div>
+
+                        <button id="swap-button" class="swap-button"
+                            type="button" aria-label="Swap units">
+                            ⇄
+                        </button>
+
+                        <div class="input-group">
+                            <label for="to-unit">To</label>
+                            <select id="to-unit"></select>
+                        </div>
+
+                    </div>
+
+                    <p id="error-message" class="error-message"></p>
+
+                    <button id="convert-button" class="convert-button"
+                        type="button">
+                        Convert Now →
+                    </button>
+
+                    <div class="result-box">
+                        <p class="result-label">CONVERSION RESULT</p>
+                        <h2 id="result-value">Your result will appear here</h2>
+                        <p id="result-details">
+                            Enter an amount to get started.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- HISTORY SECTION -->
+            <section class="history-section">
+
+                <div class="history-heading">
+                    <div>
+                        <h2>Recent conversions</h2>
+                        <p>Your latest calculations.</p>
+                    </div>
+
+                    <button id="clear-history" class="clear-button"
+                        type="button">
+                        Clear history
+                    </button>
+                </div>
+
+                <div id="history-list" class="history-list">
+                    <p class="empty-history">
+                        No conversions yet. Try your first one!
+                    </p>
+                </div>
+
+            </section>
+
+            <footer class="footer">
+                <p>© 2026 ConvertIt. Made for easier everyday conversions.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play Neon Arena, a futuristic Rock Paper Scissors game.">
+    <title>Neon Arena | Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- HEADER -->
+        <header class="game-header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <div>
+                    <h1>NEON ARENA</h1>
+                    <p>THE ULTIMATE BATTLE</p>
+                </div>
+            </div>
+
+            <div class="game-status">
+                <span class="status-dot"></span>
+                ARCADE MODE
+            </div>
+        </header>
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section">
+            <p class="intro-label">WELCOME TO THE ARENA</p>
+            <h2>Ready to <span>battle?</span></h2>
+            <p>Choose your weapon and challenge the computer.</p>
+        </section>
+
+        <!-- SCOREBOARD -->
+        <section class="scoreboard">
+
+            <div class="score-card player-score">
+                <p>PLAYER</p>
+                <h2 id="player-score">0</h2>
+                <span>YOU</span>
+            </div>
+
+            <div class="score-divider">
+                <span>VS</span>
+            </div>
+
+            <div class="score-card computer-score">
+                <p>COMPUTER</p>
+                <h2 id="computer-score">0</h2>
+                <span>CPU</span>
+            </div>
+
+        </section>
+
+        <!-- GAME AREA -->
+        <main class="game-area">
+
+            <div class="round-info">
+                <span class="round-badge" id="round-number">
+                    ROUND 1
+                </span>
+                <p>FIRST TO 5 WINS</p>
+            </div>
+
+            <h2 class="choice-title">Choose your weapon</h2>
+            <p class="choice-description">
+                Make your move and see if you can defeat the computer.
+            </p>
+
+            <!-- PLAYER CHOICES -->
+            <div class="choices">
+
+                <button class="choice-card rock" data-choice="rock"
+                    type="button">
+                    <span class="choice-icon">✊</span>
+                    <h3>ROCK</h3>
+                    <p>Crush your opponent</p>
+                </button>
+
+                <button class="choice-card paper" data-choice="paper"
+                    type="button">
+                    <span class="choice-icon">✋</span>
+                    <h3>PAPER</h3>
+                    <p>Cover the competition</p>
+                </button>
+
+                <button class="choice-card scissors" data-choice="scissors"
+                    type="button">
+                    <span class="choice-icon">✌️</span>
+                    <h3>SCISSORS</h3>
+                    <p>Cut through the challenge</p>
+                </button>
+
+            </div>
+
+            <!-- BATTLE RESULT -->
+            <section class="battle-result">
+
+                <div class="battle-display">
+
+                    <div class="battle-side">
+                        <p>YOUR MOVE</p>
+                        <span id="player-choice">?</span>
+                        <small>PLAYER</small>
+                    </div>
+
+                    <div class="battle-vs">VS</div>
+
+                    <div class="battle-side">
+                        <p>COMPUTER MOVE</p>
+                        <span id="computer-choice">?</span>
+                        <small>CPU</small>
+                    </div>
+
+                </div>
+
+                <div class="result-message" id="result-message">
+                    Choose your weapon to start!
+                </div>
+
+            </section>
+
+            <!-- RESET BUTTON -->
+            <button id="reset-button" class="reset-button"
+                type="button">
+                ↻ RESET GAME
+            </button>
+
+        </main>
+
+        <!-- HISTORY -->
+        <section class="history-section">
+
+            <div class="history-heading">
+                <div>
+                    <h2>Battle History</h2>
+                    <p>Your recent rounds</p>
+                </div>
+
+                <span class="history-count" id="history-count">
+                    0 ROUNDS
+                </span>
+            </div>
+
+            <div id="history-list" class="history-list">
+                <p class="empty-history">
+                    No battles yet. Your history will appear here.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="game-footer">
+            <p>NEON ARENA © 2026 — MAY THE BEST PLAYER WIN.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

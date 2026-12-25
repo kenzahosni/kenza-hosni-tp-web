@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maison Olive - Modern Mediterranean dining with fresh ingredients and authentic flavors.">
+    <title>Maison Olive | Mediterranean Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Maison <span>Olive.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A TASTE OF THE MEDITERRANEAN</p>
+                <h1>Good food.<br>Beautiful moments.</h1>
+                <p class="hero-description">
+                    Discover fresh ingredients, authentic flavors
+                    and the warmth of Mediterranean hospitality.
+                </p>
+                <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/home.jpg" alt="Mediterranean dining experience">
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <p class="eyebrow">MADE WITH LOVE</p>
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-intro">
+                    Simple ingredients, rich flavors and dishes
+                    inspired by the Mediterranean.
+                </p>
+
+                <div class="menu-image">
+                    <img src="images/menu.jpg" alt="Fresh Mediterranean food">
+                </div>
+
+                <div class="menu-grid">
+
+                    <article class="menu-card">
+                        <img src="images/mezze.jpg" alt="Mediterranean mezze platter">
+                        <div class="menu-card-content">
+                            <span class="menu-category">STARTER</span>
+                            <h3>Mediterranean Mezze</h3>
+                            <p>A selection of fresh dips, olives and warm bread.</p>
+                            <span class="price">18 DT</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img src="images/fish.jpg" alt="Grilled Mediterranean fish">
+                        <div class="menu-card-content">
+                            <span class="menu-category">MAIN COURSE</span>
+                            <h3>Grilled Mediterranean Fish</h3>
+                            <p>Fresh fish served with herbs and seasonal vegetables.</p>
+                            <span class="price">38 DT</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img src="images/pasta.jpg" alt="Mediterranean herb pasta">
+                        <div class="menu-card-content">
+                            <span class="menu-category">MAIN COURSE</span>
+                            <h3>Herb Pasta</h3>
+                            <p>Homemade pasta with olive oil, herbs and parmesan.</p>
+                            <span class="price">28 DT</span>
+                        </div>
+                    </article>
+
+                    <article class="menu-card">
+                        <img src="images/cake.jpg" alt="Orange blossom cake">
+                        <div class="menu-card-content">
+                            <span class="menu-category">DESSERT</span>
+                            <h3>Orange Blossom Cake</h3>
+                            <p>A soft homemade cake with a delicate citrus flavor.</p>
+                            <span class="price">14 DT</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container about-layout">
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Warm and welcoming restaurant atmosphere">
+                </div>
+
+                <div class="about-content">
+                    <p class="eyebrow">OUR STORY</p>
+                    <h2 class="section-title">More than a meal, an experience.</h2>
+                    <p>
+                        At Maison Olive, we believe that the best moments
+                        are shared around a table. Inspired by the
+                        Mediterranean lifestyle, our restaurant celebrates
+                        fresh ingredients, generous flavors and meaningful
+                        connections.
+                    </p>
+                    <p>
+                        Every dish is prepared with care, bringing together
+                        tradition and a modern approach to dining.
+                    </p>
+                    <a href="#reservations" class="text-link">Join us for a meal →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations Section -->
+        <section class="section reservation-section" id="reservations">
+            <div class="container reservation-layout">
+                <div class="reservation-content">
+                    <p class="eyebrow">YOUR TABLE AWAITS</p>
+                    <h2 class="section-title">Make a Reservation</h2>
+                    <p>
+                        Planning a special evening or a casual lunch?
+                        Reserve your table and let us take care of the rest.
+                    </p>
+
+                    <div class="reservation-image">
+                        <img src="images/reservations.jpg" alt="Beautiful restaurant table ready for guests">
+                    </div>
+                </div>
+
+                <form class="reservation-form" id="reservation-form">
+                    <div class="form-group">
+                        <label for="customer-name">Full Name</label>
+                        <input type="text" id="customer-name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-email">Email Address</label>
+                        <input type="email" id="customer-email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-date">Reservation Date</label>
+                        <input type="date" id="reservation-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guest-count">Number of Guests</label>
+                        <select id="guest-count" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8">8 Guests</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Confirm Reservation
+                    </button>
+
+                    <p class="form-message" id="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <p class="eyebrow">COME SAY HELLO</p>
+                <h2 class="section-title">Visit Maison Olive</h2>
+
+                <div class="contact-grid">
+                    <div>
+                        <h3>Location</h3>
+                        <p>Tunis, Tunisia</p>
+                    </div>
+
+                    <div>
+                        <h3>Opening Hours</h3>
+                        <p>Monday – Sunday</p>
+                        <p>12:00 PM – 11:00 PM</p>
+                    </div>
+
+                    <div>
+                        <h3>Contact</h3>
+                        <p>+216 99 999 999</p>
+                        <p>hello@maisonolive.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <a href="#home" class="logo">Maison <span>Olive.</span></a>
+            <p>Fresh flavors. Shared moments. Mediterranean soul.</p>
+            <p class="copyright">© 2026 Maison Olive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

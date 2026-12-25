@@ -1,0 +1,534 @@
+
+/* ==============================
+   1. GENERAL SETTINGS
+============================== */
+
+:root {
+    --primary: #8066c5;
+    --primary-dark: #6950aa;
+    --primary-light: #eee9fa;
+    --background: #f8f7fc;
+    --white: #ffffff;
+    --text: #302b3d;
+    --muted: #898398;
+    --border: #eeeaf4;
+    --low: #5b9875;
+    --medium: #c18a35;
+    --high: #c76572;
+    --shadow: 0 8px 25px rgba(70, 55, 105, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: min(100% - 40px, 850px);
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--text);
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.header-tagline {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   3. WELCOME SECTION
+============================== */
+
+.welcome-section {
+    padding: 55px 0 30px;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.welcome-section h1 {
+    font-size: clamp(32px, 6vw, 45px);
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.welcome-text {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* ==============================
+   4. TASK OVERVIEW
+============================== */
+
+.overview-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.stat-label {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.stat-card strong {
+    color: var(--primary);
+    font-size: 29px;
+}
+
+
+/* ==============================
+   5. PROGRESS BAR
+============================== */
+
+.progress-section {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow);
+}
+
+.progress-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 13px;
+}
+
+.progress-heading h2 {
+    font-size: 16px;
+}
+
+.progress-heading span {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.progress-track {
+    height: 9px;
+    background: var(--primary-light);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: var(--primary);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+
+/* ==============================
+   6. ADD TASK SECTION
+============================== */
+
+.add-task-section,
+.tasks-section {
+    background: var(--white);
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 28px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    letter-spacing: -0.4px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 17px;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: #fcfbfe;
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.add-button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.add-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   7. TASK FILTERS
+============================== */
+
+.task-filters {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 17px;
+    margin-bottom: 20px;
+}
+
+.filter-button {
+    padding: 8px 17px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.filter-button:hover {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.filter-button.active {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+
+/* ==============================
+   8. TASK CARDS
+============================== */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.task-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fff;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.task-item:hover {
+    border-color: #d9cef0;
+    transform: translateY(-2px);
+}
+
+.task-checkbox {
+    width: 18px;
+    height: 18px;
+    margin-top: 4px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.task-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-content h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+    overflow-wrap: anywhere;
+}
+
+.task-content p {
+    color: var(--muted);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-content h3 {
+    text-decoration: line-through;
+    color: #aaa5b4;
+}
+
+.task-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.priority-badge,
+.due-date {
+    padding: 4px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.priority-low {
+    color: var(--low);
+    background: #eaf5ee;
+}
+
+.priority-medium {
+    color: var(--medium);
+    background: #fff4df;
+}
+
+.priority-high {
+    color: var(--high);
+    background: #fcebed;
+}
+
+.due-date {
+    color: var(--muted);
+    background: #f3f1f7;
+}
+
+.task-actions {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.task-actions button {
+    width: 31px;
+    height: 31px;
+    border: none;
+    border-radius: 7px;
+    background: #f5f3f9;
+    color: var(--muted);
+    transition: all 0.2s ease;
+}
+
+.task-actions button:hover {
+    background: var(--primary-light);
+    color: var(--primary);
+}
+
+.task-actions .delete-button:hover {
+    background: #fcebed;
+    color: var(--high);
+}
+
+
+/* ==============================
+   9. EMPTY STATE
+============================== */
+
+.empty-state {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.empty-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.empty-state h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.empty-state p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* ==============================
+   10. FOOTER
+============================== */
+
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
+/* ==============================
+   11. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: min(100% - 28px, 850px);
+    }
+
+    .header-content {
+        min-height: 65px;
+    }
+
+    .header-tagline {
+        font-size: 11px;
+    }
+
+    .welcome-section {
+        padding-top: 38px;
+    }
+
+    .overview-section {
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 14px 11px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .stat-card strong {
+        font-size: 24px;
+    }
+
+    .add-task-section,
+    .tasks-section {
+        padding: 20px 15px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+    .task-actions {
+        margin-left: 30px;
+    }
+
+    .task-filters {
+        gap: 3px;
+    }
+
+    .filter-button {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+}
